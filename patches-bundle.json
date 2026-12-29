@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-29T10:05:34",
-  "description": "## [2.9.0-dev.6](https://github.com/MorpheApp/morphe-patches/compare/v2.9.0-dev.5...v2.9.0-dev.6) (2026-12-29)\n\n### ✨ New Features\n\n* **YouTube - SponsorBlock:** Show and undo your segment votes ([6c3deb0](https://github.com/MorpheApp/morphe-patches/commit/6c3deb08a9b666847a9cce6c6c79c18e1ba3df59))",
-  "download_url": "https://github.com/MorpheApp/morphe-patches/releases/download/v2.9.0-dev.6/patches-2.9.0-dev.6.mpp",
+  "created_at": "2026-12-29T23:52:09",
+  "description": "## [2.9.0-dev.6.fork.2](https://github.com/0xAnasEzz/morphe-patches/releases/tag/v2.9.0-dev.6.fork.2) (2026-12-29)\n\n### 🐛 Bug Fixes\n\n* **YouTube - Hold gesture:** Video plays at 2x speed while pressing with slide to seek, and the hold gesture can not be used together with slide to seek (#7264) ([9f75d9173](https://github.com/0xAnasEzz/morphe-patches/commit/9f75d9173))\n* **YouTube - Hide layout components:** Members-only videos are not hidden in the feed if RenderNext draws them without calling the filter ([bab01c57a](https://github.com/0xAnasEzz/morphe-patches/commit/bab01c57a))\n* **YouTube - Feed video actions:** Watch later and Add to queue buttons are missing on the feed cards that RenderNext draws with icons named by their resource (#7301) ([09ef9dc96](https://github.com/0xAnasEzz/morphe-patches/commit/09ef9dc96))\n* **YouTube - Hide Shorts components:** \"Hide action button labels\" moves the action buttons down if the sound button is hidden (#7309) ([61447cd03](https://github.com/0xAnasEzz/morphe-patches/commit/61447cd03))\n* **YouTube - Hide Shorts components:** Join and Subscribe buttons are not hidden if the server sends the parts of the Shorts overlay as separate elements (#7263) ([94bbdaded](https://github.com/0xAnasEzz/morphe-patches/commit/94bbdaded))\n* **YouTube - Glass thumbnail badges:** Blurred area without a badge stays over the video that plays in the feed (#7307) ([75c504dcc](https://github.com/0xAnasEzz/morphe-patches/commit/75c504dcc))",
+  "download_url": "https://github.com/0xAnasEzz/morphe-patches/releases/download/v2.9.0-dev.6.fork.2/patches-2.9.0-dev.6.fork.2.mpp",
   "signature_download_url": "",
-  "version": "2.9.0-dev.6",
-  "public_key": "g8Ys9leTu2yeixojeR35HrNkK6eOSLpA6nNIizRutqI="
+  "version": "2.9.0-dev.6.fork.2",
+  "public_key": "EuVoFzDYoYpbPxIsWm1lTqrx4IsVKr3316Qe5JguBUE="
 }
